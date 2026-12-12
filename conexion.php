@@ -1,8 +1,8 @@
 <?php
-$servidor = "sql202.infinityfree.com";
-$usuario = "if0_43435281";
-$password = "qUWUJJWbATZCCP";
-$bd = "if0_43435281_datos_formulario"; 
+$servidor = "HTTPS://infinityfree.com";
+$usuario = "if0_XXXXXXXX";
+$password = "TU_CONTRASEÑA_AQUI";
+$bd = "if0_XXXXXXXX_datos_formulario"; 
 
 $conexion = mysqli_connect($servidor, $usuario, $password, $bd);
 
