@@ -1,0 +1,224 @@
+/* fondo de la pagina */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #292929; /* color de texto */
+    background: #27295b; /* color de fondo */
+}
+
+
+/* encabezado */
+header {
+    background: #304c70;
+    color: white;
+    text-align: center;
+    margin-left: 800px;
+    margin-top: 50px;
+    margin-right: 40px;
+    border-radius: 20px;
+}
+
+
+
+main {
+    max-width: 850px;
+    padding: 0 16px;
+}
+
+
+
+section {
+    background: rgb(114, 181, 229);
+    padding: 18px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+}
+
+
+/* primer texto (superior izquierda) "¿que es el bullying?" */
+.par1{
+    margin-top: 110px;
+    margin-right: 200px;
+    margin-left: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+}
+
+
+/* segundo texto (media derecha) "¿que hacer?" */
+.par2{
+    margin-top: 100px;
+    margin-right: -620px;
+    margin-left: 700px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+}
+
+
+/* tercer texto (inferior izquierda) "mensaje para promover el respeto" */
+.par3{
+    margin-top: 150px;
+    margin-right: 200px;
+    margin-left: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+}
+
+
+/* color de subtitulos de cada parrafo */
+h2 { color: #721096; }
+
+
+/* diseño del link para el formulario "contesta nuestra encuesta" */
+.link { 
+    color: #7a1d61;
+    font-weight: bold; 
+    background-color: rgb(141, 195, 233);
+    margin-right: 270px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+/* hover del link */
+.link :hover{
+    color: #ffffff;
+}
+ 
+
+/* diseño y acomodo de la imagen 1 (superior derecha) */
+.img1{
+    margin-top: -200px;
+    margin-left: 800px;
+    width: 500px;
+    height: 300px;
+    box-shadow: 0 5px 15px rgba(139, 92, 246, 0.6);
+}
+
+
+/* diseño y acomodo de la imagen 2 (media izquierda) */
+.img2{
+    margin-top: -250px;
+    margin-right: 800px;
+    width: 500px;
+    height: 300px;
+    box-shadow: 0 5px 15px rgba(139, 92, 246, 0.6);
+}
+
+
+/* diseño y acomodo de la imagen 3 (inferior derecha) */
+.img3{
+    margin-top: -250px;
+    margin-left: 800px;
+    width: 500px;
+    height: 300px;
+    box-shadow: 0 5px 15px rgba(139, 92, 246, 0.6);
+}
+
+
+/* diseño y acomodo del logotipo (arriba del todo a la izquierda) */
+.img4{
+    margin-top: -130px;
+    margin-left: 200px;
+    width: 250px;
+    height: 250px;
+    border-radius: 100%;
+    box-shadow: 0 5px 25px rgba(77, 10, 235, 0.6);
+}
+
+
+/* diseño del apartado inferior */
+.lin{
+    background-color: rgb(141, 195, 233);
+    text-align: center;
+    color: black;
+}
+
+
+/* diseño de los links inferiores */
+.li{
+    color: black;
+}
+
+
+/* hover de los links inferiores */
+.l1 :hover{
+    color: #ff0000;
+}
+
+
+/**/
+/* estilos del formulario */
+/**/
+
+/* titulo del formulario */
+.t2{
+    background: rgb(114, 181, 229);
+    color: #ffffff;
+    text-align: center;
+    margin-right: 550px;
+    margin-left: 550px;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(77, 10, 235, 0.6);
+}
+
+
+/* subtitulo del formulario "contesta las preguntas con sinseridad" */
+.p1{
+    background: rgb(114, 181, 229);
+    text-align: center;
+    margin-right: 450px;
+    margin-left: 450px;
+    border-radius: 16px;
+}
+
+/* diseño del recuadro del formulario */
+.formulario{
+    margin-left: 300px;
+    margin-right: 300px;
+}
+
+
+/* largo de la caja de texto de respuesta de preguntas abiertas */
+input{
+    padding: 0 250px 0 30px;
+}
+
+
+/* diseño del link al regreso de la pagina */
+.link2{
+    margin-left: 650px;
+    margin-right: 650px;
+    background-color: aquamarine;
+    text-align: center;
+}
+
+
+/* hover del link2 */
+.link2 :hover{
+    color: #ff0000;
+}
+
+/* boton para cerrar sesion */
+.cerrar{
+    background-color: azure;
+    margin-left: 1250px;
+    margin-top: 10px;
+    margin-right: 35px;
+    border-radius: 20px;
+}
+
+
+/* hover de cerrar */
+.cerrar :hover{
+    color: #ff0000;
+}
+
+
+/* pie de pagina */
+footer {
+    margin-top: 50px;
+    text-align: center;
+    padding: 18px;
+    color: white;
+    font-weight: bold;
+    background: #151631;
+}
