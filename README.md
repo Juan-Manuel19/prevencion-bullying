@@ -49,18 +49,18 @@
 ```text
 prevencion_bullying/
 ├── css/
-│   └── estilos.css           # Estilos visuales y diseño responsivo
-|   |__ estilos2.css
-|   |__ estilos3.css               
+│   └── estilos_final.css           # Estilos visuales y diseño responsivo
+|   |__ estilos_index-formulario.css
+|   |__ estilos_inicio.css               
+|   |__ estilos_registro.css
 ├── img/                      
-│   ├── logo.webp             # Recursos gráficos optimizados (WebP / JPG)
-│   └── imagen1.webp
-|   |__ imagen2.webp
-|   |__ imagen3.webp   
+│   ├── logo_pb.png             # Recursos gráficos optimizados (WebP / PNG)
+│   └── OIP.webp
+|   |__ stop_bullying.webp
+|   |__ victima del bullying.webp   
 |── conexion.php              # Conexión PDO segura a la base de datos MySQL
 ├── formulario.php            # Formulario y procesador POST de datos
 ├── index.php                 # Página de inicio / Pantalla principal
-├── schema.sql                # Script de creación de tablas para phpMyAdmin
 └── README.md                 # Documentación técnica oficial del proyecto
 ```
 
@@ -68,7 +68,6 @@ prevencion_bullying/
 * **`index.php`**: Pagina principal sobre la pagina web que se trata sobre el bullying sobre su prevencion donde se presenta la informacion 
 * **`conexion.php`**: Se establce la conexion sobre la pagina web para que la puedan explorar que esto se conecat a la base de datos Mysql 
 * **`formulario.php`**: El formulario sobre la prevencion de bullying se procesan los datos enviados por varios metodos el formulario puede llegarce a contestarse cada uno de los alumnos
-* **`schema.sql`**: LAs tablas necesarias para poder importar las bases de datos en phpMyAdmin
 
 ---
 
@@ -159,7 +158,7 @@ prevencion_bullying/
 ```bash
 git status
 git add .
-git commit -m "Semana 14: Finaliza documentación técnica README.md"
+git commit -m "Subir el proyecto web completo junto con el README.md"
 git push origin main
 ```
 
